@@ -1,0 +1,71 @@
+---
+import Base from "../layouts/Base.astro";
+---
+
+<Base title="Bookshelf - Noah Schell" currentPage="bookshelf">
+    <section aria-labelledby="bookshelf-heading">
+        <h1 id="bookshelf-heading">Recently Read</h1>
+        <ul>
+            <li>
+                Of a Common Pasture <span>-- Yousup Lee</span>
+            </li>
+            <li>
+                Secret Thoughts of an Unlikely Convert{" "}
+                <span>— Rosaria Butterfield</span>
+            </li>
+            <li>
+                The Bruised Reed <span>— Richard Sibbes</span>
+            </li>
+            <li>
+                Leisure, the Basis of Culture <span>— Josef Pieper</span>
+            </li>
+            <li>
+                Piranesi <span>— Susanna Clarke</span>
+            </li>
+            <li>
+                Gentle and Lowly <span>— Dane Ortlund</span>
+            </li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="next-heading">
+        <h2 id="next-heading">Next Up</h2>
+        <ul>
+            <li>
+                Caves of Steel<span> — Isaac Asimov</span>
+            </li>
+            <li>
+                Partita<span> — Barbara Kingsolver</span>
+            </li>
+        </ul>
+    </section>
+</Base>
+
+<style>
+    section + section {
+        margin-top: 2.5rem;
+    }
+
+    h1,
+    h2 {
+        font-size: 1.1rem;
+        font-weight: 500;
+        color: var(--link);
+        margin: 0 0 0.75rem;
+    }
+
+    ul {
+        list-style: none;
+        border-top: 1px solid var(--border);
+    }
+
+    li {
+        padding: 0.7rem 0;
+        border-bottom: 1px solid var(--border);
+        font-size: 0.9rem;
+    }
+
+    li span {
+        color: var(--text-muted);
+    }
+</style>
